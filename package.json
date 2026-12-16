@@ -34,7 +34,7 @@
     "happy-dom": "21.0.4",
     "syncpack": "14.0.0",
     "typescript": "5.9.2",
-    "vite": "8.3.5",
+    "vite": "8.4.4",
     "vitest": "5.0.5"
   },
   "msw": {
